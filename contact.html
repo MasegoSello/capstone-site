@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Masego Sello</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+    </nav>
+</header>
+
+<main id="main">
+
+    <section id="contact">
+        <h1>Contact Me</h1>
+
+        <p>Feel free to contact me using the form below.</p>
+
+        <form id="contactForm">
+
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name"
+                   required minlength="2">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email"
+                   required placeholder="you@example.com">
+
+            <label for="topic">Topic</label>
+            <select id="topic" name="topic">
+                <option value="general">General question</option>
+                <option value="project">Project idea</option>
+                <option value="feedback">Feedback</option>
+            </select>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message"
+                      rows="4" required></textarea>
+
+            <fieldset>
+                <legend>Preferred reply:</legend>
+
+                <label>
+                    <input type="radio" name="reply" value="email">
+                    Email
+                </label>
+
+                <label>
+                    <input type="radio" name="reply" value="phone">
+                    Phone
+                </label>
+            </fieldset>
+
+            <label for="copy-message">
+                <input type="checkbox" id="copy-message"
+                       name="copy-message">
+                Send me a copy of this message
+            </label>
+
+            <label for="phone">Phone number:</label>
+            <input type="tel" id="phone" name="phone"
+                   pattern="[0-9\-]+"
+                   title="Enter digits and dashes only"
+                   placeholder="e.g. 071-234-5678">
+
+            <button type="submit">Send</button>
+
+        </form>
+
+        <p id="formMessage" role="status"></p>
+
+    </section>
+
+</main>
+
+<footer style="text-align: center;">
+    <p>&copy; 2026 Masego Sello</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

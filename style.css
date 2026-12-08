@@ -1,0 +1,292 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    display: flex;
+    background-color: #055f75;
+    padding: 16px;
+    justify-content: center;
+    gap: 10px;
+}
+
+.nav-link {
+    color: #c11635;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 16px;
+    width: 100%;
+}
+
+.nav-link:hover {
+    background-color: #0c0cc6;
+    border-radius: 5px;
+}
+
+.active {
+    border-bottom: 3px solid #1898cb;
+}
+
+section {
+    padding: 30px;
+    min-height: 200px;
+    scroll-margin-top: 10px;
+}
+
+#home {
+    background-color: #12bcd2;
+    text-align: center;
+}
+
+#about {
+    background-color: #15c2e1;
+}
+
+#projects {
+    background-color: #1eb4d6;
+}
+
+#contact {
+    background-color: #11a8da;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 900px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    padding: 16px;
+}
+
+.project-card {
+    background-color: #222222;
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+#contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 480px;
+    padding: 16px;
+}
+
+#contactForm input,
+#contactForm select,
+#contactForm textarea {
+    padding: 10px;
+    border: 2px solid #999999;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+#contactForm input:focus,
+#contactForm textarea:focus {
+    outline: none;
+    border-color: #9E1B32;
+}
+
+#contactForm button {
+    background-color: #222222;
+    color: #ffffff;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#contactForm button:hover {
+    background-color: #9E1B32;
+}
+
+a:focus,
+button:focus {
+    outline: 3px solid #9E1B32;
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        scroll-behavior: auto !important;
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        .navbar {
+            display: flex;
+            background-color: #3a3a3a;
+            padding: 16px;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .nav-link {
+            color: #10bcd7;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 16px;
+        }
+
+        .nav-link:hover {
+            background-color: #b60f86;
+            border-radius: 5px;
+        }
+
+        .active {
+            border-bottom: 3px solid #08abc7;
+        }
+
+        section {
+            padding: 30px;
+            min-height: 200px;
+            scroll-margin-top: 10px;
+        }
+
+        #home {
+            background-color: #12a4d1;
+        }
+
+        #about {
+            background-color: #12a9d6;
+        }
+
+        #projects {
+            background-color: #11a1cd;
+        }
+
+        #contact {
+            background-color: #1ea8d2;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        @media (max-width: 900px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+ .nav-link {
+    padding: 12px 16px;
+    width: 100%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * {
+        scroll-behavior: auto !important;
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+  
+
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        .navbar {
+            display: flex;
+            background-color: #3a3a3a;
+            padding: 16px;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .nav-link {
+            color: #16b2ce;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 16px;
+        }
+
+        .nav-link:hover {
+            background-color: #b00875;
+            border-radius: 5px;
+        }
+
+        .active {
+            border-bottom: 3px solid #10b8e6;
+        }
+
+        section {
+            padding: 30px;
+            min-height: 200px;
+            scroll-margin-top: 10px;
+        }
+
+        #home {
+            background-color: #17b2d4;
+        }
+
+        #about {
+            background-color: #1c9cc7;
+        }
+
+        #projects {
+            background-color: #12abde;
+        }
+
+        #contact {
+            background-color: #17abd4;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        @media (max-width: 900px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+ .nav-link {
+    padding: 12px 16px;
+    width: 100%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * {
+        scroll-behavior: auto !important;
+        transition: none !important;
+        animation: none !important;
+    }
+}
