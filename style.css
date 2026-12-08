@@ -77,6 +77,12 @@ img {
     padding: 20px;
     border-radius: 6px;
     text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
 }
 
 /* CONTACT FORM */
@@ -144,4 +150,44 @@ button:focus {
         transition: none !important;
         animation: none !important;
     }
+}
+
+/* DARK MODE */
+body.dark-mode {
+    background-color: #121212;
+    color: #f4f4f4;
+}
+
+body.dark-mode #home,
+body.dark-mode #about,
+body.dark-mode #projects,
+body.dark-mode #contact {
+    background-color: #1f2933;
+    color: #f4f4f4;
+}
+
+body.dark-mode .navbar {
+    background-color: #111111;
+}
+
+body.dark-mode .project-card {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+body.dark-mode #contactForm input,
+body.dark-mode #contactForm select,
+body.dark-mode #contactForm textarea {
+    background-color: #333333;
+    color: #ffffff;
+    border-color: #777777;
+}
+
+#themeToggle {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #055f75;
+    color: #ffffff;
 }
