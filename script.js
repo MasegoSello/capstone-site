@@ -50,7 +50,7 @@ if (form) {
 
         }
 
-        message.textContent = "Thanks, " + name + "! Your message was received.";
+message.textContent = "Thanks, " + name + "! Your message passed validation. This demo form does not send emails.";
 
         form.reset();
 
