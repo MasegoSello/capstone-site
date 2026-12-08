@@ -16,6 +16,9 @@ if (grid) {
         const card = document.createElement("div");
 
         card.className = "project-card";
+       card.addEventListener("click", function () {
+    alert("You selected: " + project.title);
+}); 
 
         card.innerHTML = "<h3>" + project.title + "</h3><p>" + project.description + "</p>";
 
